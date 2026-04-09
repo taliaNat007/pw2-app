@@ -1,2 +1,1 @@
-# pw2-app
-desenvolvido na aula 08-04
+# pw2-app-web
